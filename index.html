@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Mount Caramel Book Club</title>
+
+    <style>
+        body {
+            background-color: rgb(247, 239, 239);
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background-color: brown;
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+        nav {
+            /*first lesson*/
+            background-color: aquamarine;
+            border-radius: 20px;
+            /*second lesson*/
+            padding: 10px;
+            /*third lesson*/
+            position: sticky;
+            top: 0;
+            z-index: 2;
+        }
+
+        #intro {
+            background-color: rgb(245, 185, 242);
+            padding: 10px;
+        }
+
+        #content1 h2,
+        .content2 h2 {
+            background-color: rgb(241, 252, 96);
+            padding: 5px;
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+
+        #bestsellers,
+        footer {
+            background-color: rgb(235, 247, 75);
+            padding: 10px;
+        }
+
+        header,
+        nav,
+        #intro,
+        #content1,
+        .content2,
+        #bestsellers,
+        footer {
+            border: 1px solid black;
+            margin: 10px;
+        }
+
+        header h1 {
+            color: rgb(19, 17, 17);
+            font-size: 40px;
+            margin: 20px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #242323;
+        }
+
+        ul {
+            list-style-type: none;
+        }
+
+        nav li {
+            margin: 10px;
+            padding: 5px;
+            border: 1px solid;
+        }
+
+        li a {
+            text-decoration: none;
+            color: red;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .teacher-info {
+            /*third lesson*/
+            border: 1px solid #ddd;
+            padding: 10px;
+            margin: 10px 0;
+            box-shadow: 6px 0px 21px -3px #333333;
+             
+            
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 5px;
+            color: #181616;
+        }
+
+        tr:last-child {
+            color: red;
+        }
+
+        button {
+/*first lesson*/
+            background-color: red;
+            color: white;
+            /*second lesson*/
+            font-size: 18px;
+            padding: 8px;
+            /*third lesson*/
+            border: none;
+            border-radius: 5px;
+            /*fourth lesson*/
+            position: fixed;
+            right: 50px;
+            bottom: 40px;
+        }
+
+        /*fourth lesson*/
+        #book reviews p,
+        #book reviews h3 {
+            position: relative;
+            left: 40%;
+            width: 400px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mount Caramel Book Club</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="https://dyslexiafoundation.org/books-children-books/" target="_blank">Online Resources</a></li>
+            <li><a href="#">Reading Groups</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <div id="intro">
+        <h2>Welcome to Mount Caramel Book Club</h2>
+        <img src="./public/zx.jpg" alt="Books" width="300">
+        <p>The Mount Caramel Book Club is an online community of readers.</p>
+    <!--Content1-->
+        <div id="Content1">
+            <div class="Teacher info">
+                <div>
+                    <h2>Meet our teachers</h2>
+                    <h3>Ms.Emma</h3>
+                    <img src="./public/teach1.jpg" alt="Emma" width="308">
+                    <p>She teaches elementary school kids.She has a bachelors degree in elementary education</p>
+                </div>
+            </div>
+            <e</h3>
+            <div class="Teacher infoh3>Ms. Carolin">
+                <div>
+        
+                    <img src="./public/teach2.jpg" alt="Caroline" width="308">
+                </div>
+                <div>
+                    <P>She teaches seondary and high school kids. She has a master of Arts..</P>
+                </div>
+            </div>
+        </div>
+
+    <div id="book-reviews" class="content2">
+        <h2>Book Review</h2>
+        <h3>Alice in Wonderland</h3>
+        <p><strong>Amit:</strong> I loved reading this book. A must-read!</p>
+        <p><strong>Sekhar:</strong> I really enjoyed this book.</p>
+    </div>
+    div id="videos" class="Content2">
+    <h2>Related videos</h2>
+    <div>
+        <video width="480" height="360" controls autoplay>
+            <source src="./public/video2.mp4">
+            Your browser does not support the video tag.
+        </video>
+        <br><br>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/EiZ9phaAU7Y?si=xsrR_X1TRDc-bt-e"
+            title="YouTube video player" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+
+    <div class="content2">
+        <h2>Opening Timings</h2>
+        <table>
+            <tr>
+                <th>Monday</th>
+                <td>11AM - 3PM</td>
+            </tr>
+            <tr>
+                <th>Tuesday</th>
+                <td>11AM - 3PM</td>
+            </tr>
+            <tr>
+                <th>Wednesday</th>
+                <td>11AM - 3PM</td>
+            </tr>
+            <tr>
+                <th>Thursday</th>
+                <td>11AM - 3PM</td>
+            </tr>
+            <tr>
+                <th>Friday</th>
+                <td>11AM - 3PM</td>
+            </tr>
+            <tr>
+                <th>Saturday</th>
+                <td>11AM - 3PM</td>
+            </tr>
+            <tr>
+                <th>Sunday</th>
+                <td>Closed</td>
+            </tr>
+        </table>
+    </div>
+
+    <div id="bestsellers">
+        <h2>Bestseller Books</h2>
+        <p><em>Charlie and the Chocolate Factory</em> by Roald Dahl</p>
+        <p><em>The Cat in the Hat</em> by Dr. Seuss</p>
+        <p><em>The Little Prince</em> by Antoine de Saint-Exupéry</p>
+        <p><em>Where the Wild Things Are</em> by Maurice Sendak</p>
+    </div>
+
+    <footer>
+        <h2>Contact Us</h2>
+        <p>Phone: +1124533</p>
+        <address>36th Main, Palm Street, Delhi</address>
+    </footer>
+
+    <button>Enquiry</button>
+
+</body>
+
+</html>
